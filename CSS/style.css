@@ -1,0 +1,48 @@
+body {
+  background-color: rgba(207, 134, 255, 0.144);
+  font-family:cursive;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  text-align: center;
+}
+header {
+padding: 20px;
+background: #a67db6a6;
+color: white;
+}
+.container {
+background:White;
+padding: 30px;
+margin: 40px auto;
+width: 80%;
+max-width: 400px;
+border-radius: 12px;
+box-shadow: 0 0 10px rgba(0,0,0,0.15);
+}
+#frase {
+font-size: 1.2rem;
+margin-bottom: 20px;
+font-weight: bold;    
+}
+button {
+background:rgba(237, 193, 243, 0.822);
+color: white;
+border: none;
+padding: 10px 20px;
+border-radius: 8px;
+cursor: pointer;
+font-size: 25px;
+}
+button:hover{
+background:#d4bcebc2;
+}
+footer {
+margin-top: auto;
+padding: 15px 0;
+background: #4d325cc2;
+font-size: 15px;
+}    
+
+
